@@ -1,4 +1,6 @@
 # Build a WordPress MCP plugin from scratch
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-wolffe-content-mcp-6e8e07ec/badge.svg)](https://www.tensorblock.co/mcp/servers/github-wolffe-content-mcp-6e8e07ec)
+
 
 Build an MCP server for WordPress posts and pages. Start with eight editing tools, then choose whether connected clients can publish, move items to Trash, restore drafts or permanently delete content. Configure access to custom fields, categories, tags and featured images.
 
